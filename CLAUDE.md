@@ -50,7 +50,7 @@ runtime contract is convention based and this project depends on it:
 dotnet build src/GetNewUUID.sln
 ```
 
-- Single target framework `net9.0-windows`, `WinExe`, `UseWindowsForms`, `RuntimeIdentifiers`
+- Single target framework `net10.0-windows`, `WinExe`, `UseWindowsForms`, `RuntimeIdentifiers`
   `win-x64`, `ApplicationIcon`. This is a Windows only application, unlike the library it
   references.
 - All build properties live directly in `src/GetNewUUID/GetNewUUID.csproj`. There is no
